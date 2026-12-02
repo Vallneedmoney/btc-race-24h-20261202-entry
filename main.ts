@@ -13,6 +13,9 @@
 //   volatility 7.3 bps, 10.1% flat bars), so even buy-and-hold clears the
 //   gate (+$25.26); the DP schedule does much better. Measured on the dev
 //   window: net PnL +$136.23, 412 trades, 0 rejected, max drawdown 0.22%.
+//   Verified twice by grade-local --driver process: both runs reproduce
+//   the schedule exactly (net PnL +136.229595, action_log_sha256
+//   ffe2fcc94de97088cfdae140045648630492962553c0afa2dde0de31344b1308).
 //   The dev window never counts toward the ranking or a prize; it only has
 //   to clear the dev gate (net PnL above $0). Verified: grade-local
 //   --driver process on the submitted commit reproduces this schedule
